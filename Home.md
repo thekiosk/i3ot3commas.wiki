@@ -14,6 +14,9 @@ This code will compose json messages and will be sent to 3commas endpoint.
 
 
 ## Create Tradingview Alert with below information.
+Add web hook URL here.
+<img width="440" alt="image" src="https://user-images.githubusercontent.com/6868978/156971087-6b2401c9-9688-46da-8d3d-7abc6eeff6ab.png">
+
 This configuration will send json messages to 3commas endpoint
 
 `{
