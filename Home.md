@@ -22,7 +22,7 @@ Add web hook URL here.
 Below configuration will send json messages to 3commas endpoint.
 
 `{
-    "owner" : "Knot",
+    "owner" : "User1",
     "data": {{strategy.order.comment}}
 }`
 
